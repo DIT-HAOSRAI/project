@@ -31,11 +31,11 @@ function login_user(PDO $conn): array|false {
 
 $crrnt_user = login_user($pdo);
 
-if ($crrnt_user == false) {
-    echo 0;
-} else {
-    echo $crrnt_us  er['username'];
-}
+// if ($crrnt_user == false) {
+//     echo 0;
+// } else {
+//     echo $crrnt_us  er['username'];
+// }
 
 
 
