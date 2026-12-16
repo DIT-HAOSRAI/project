@@ -33,6 +33,12 @@ CREATE TABLE `fruits` (
   `price` int(11) NOT NULL DEFAULT 0
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+CREATE TABLE `users` (
+	`user_id` INT PRIMARY KEY AUTO_INCREMENT,
+    `username` VARCHAR(25) NOT NULL UNIQUE KEY,
+    `password` VARCHAR(25) NOT NULL
+);
+
 --
 -- Dumping data for table `fruits`
 --
@@ -41,6 +47,9 @@ INSERT INTO `fruits` (`fruit_id`, `fruit_name`, `price`) VALUES
 (1, 'banana', 5),
 (2, 'mango', 15),
 (3, 'Guava', 25);
+
+INSERT INTO `users` (`username`, `password`) VALUES 
+	('user_a', '123'), ('user_b', 'abc'), ('user_c', '321');
 
 --
 -- Indexes for dumped tables
