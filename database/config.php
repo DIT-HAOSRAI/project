@@ -19,6 +19,11 @@ try {
     exit("DB connection failed: " . htmlspecialchars($e->getmessage(), ENT_QUOTES, 'UTF-8'));
 }
 
+$current_user = [
+    'username' => 'basta_tao_ako_kunwari',
+    'is_seller' => 1
+]
+
 // echo '<pre>';
 // print_r($pdo);
 // echo '</pre>';
