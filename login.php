@@ -6,8 +6,8 @@ require_once __DIR__ . '/database/config.php';
 
 function login_user(PDO $conn): array|false {
 
-    $username = 'user_a';
-    $passw = '123';
+    $username = 'user_b';
+    $passw = 'abc';
 
     $qry = "
         SELECT * FROM users
@@ -31,11 +31,11 @@ function login_user(PDO $conn): array|false {
 
 $crrnt_user = login_user($pdo);
 
-// if ($crrnt_user == false) {
-//     echo 0;
-// } else {
-//     echo $crrnt_us  er['username'];
-// }
+if ($crrnt_user == false) {
+    echo "no current user....";
+} else {
+    echo $crrnt_user['username'];
+}
 
 
 

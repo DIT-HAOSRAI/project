@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/database/config.php';
+require_once __DIR__ . '/login.php';
 
 function get_all_fruits($conn) {
     $sql = "SELECT * FROM `fruits`";
@@ -32,6 +33,6 @@ foreach ($all_fruits as $fruit) {
     <title>Index</title>
 </head>
 <body>
-    
+    <h1><?= $crrnt_user['username'] ?></h1><br>
 </body>
 </html>
